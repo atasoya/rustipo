@@ -1,5 +1,7 @@
 # Rustipo
 
+![Banner](docs/assets/rustipo-banner.png)
+
 Rustipo is an open-source, themeable static site generator written in Rust for blogs, notes, docs, personal sites, and other Markdown-first websites.
 
 Rustipo is Markdown-first for content authoring and uses Tera templates for reusable layout.
